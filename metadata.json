@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "validated_at": "2026-11-16T16:21:30.385662+00:00",
+  "validated_at": "2026-11-23T18:45:44.966266+00:00",
   "source_url": "https://public-dns.info/nameserver/us.txt",
-  "source_sha256": "d9931648067e4a29c7f2e34cffbbc64e7f6af79adb416fb7315ace1e4803baf8",
+  "source_sha256": "1e64eca7fa73089c4da21c2598af8d2447fba8736472f1c47bf300551177ed7b",
   "config": {
     "go_version": "1.27.1",
     "dnsfaster_ref": "2ba7c0afdabd9fde0128a5fabf755cecf6ae2617",
@@ -21,10 +21,10 @@
     "maximum_p95_ms": 400
   },
   "dnsfaster_version": "v1.0.1-0.20260907165926-2ba7c0afdabd",
-  "candidates": 1860,
-  "passing": 1492,
+  "candidates": 1747,
+  "passing": 1241,
   "sha256": {
-    "resolvers.txt": "692f300ecf0edd3f4adb7a67307b2a42f60371d3589e280c1b82aa3adccd72a7",
-    "top20.txt": "5062f438ce5f06a4ca97a8c9c6d3ecd6356ceb1d86beecb033311f24028ab41e"
+    "resolvers.txt": "6fa733e7a339272e10e8e25819ab040ea520f631099d04fa454610d00c74d6ad",
+    "top20.txt": "feb5fdf9d81b232d748e750bc807151941f60f23bcb78aed1659ac81205c1f35"
   }
 }
